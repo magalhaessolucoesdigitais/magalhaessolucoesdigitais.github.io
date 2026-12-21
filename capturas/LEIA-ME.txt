@@ -1,0 +1,17 @@
+CAPTURAS REAIS DAS TELAS DOS PROJETOS
+=====================================
+Coloque aqui as capturas de tela reais dos seus projetos. Elas aparecem
+sozinhas no portfólio do site, no lugar da tela ilustrativa. Não é preciso
+mexer no código.
+
+Nomes dos arquivos (exatamente assim, em PNG):
+  clinic-manager.png
+  loja-virtual.png
+  gestao-estoque-ofertas.png
+  cardapio-digital.png
+
+Recomendado: proporção 16:10 (por exemplo 1280 x 800 pixels), com o arquivo
+abaixo de 400 KB. Antes de publicar, confira se a captura não mostra dados
+reais de clientes (nomes, telefones, chaves Pix, prontuários).
+
+Se um arquivo não existir, o site continua mostrando a tela ilustrativa.
